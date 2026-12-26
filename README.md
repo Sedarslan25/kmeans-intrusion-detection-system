@@ -1,8 +1,19 @@
-# K-Means Intrusion Detection System
+# K-Means ile Ağ Anomalisi Analizi
 
-An educational intrusion-detection workflow built with Python and the NSL-KDD dataset. The project preprocesses network-traffic features, normalizes them, trains a K-Means anomaly model, evaluates results, and includes scripts for live-traffic monitoring and simulation.
+**NSL-KDD veri kümesinde ağ trafiğini hazırlayan, K-Means ile kümeleyen ve sonuçları ayrı test verisiyle değerlendiren Python projesi.**
 
-> **Türkçe özet:** NSL-KDD veri kümesi üzerinde ağ trafiğini ön işleyen, normalize eden, K-Means ile anomali tespiti yapan ve canlı trafik izleme/saldırı simülasyonu adımları içeren eğitim amaçlı IDS projesi.
+Ağ kayıtlarındaki sayısal özellikler farklı ölçeklerde olabilir. Bu çalışma, verileri karşılaştırılabilir hale getirdikten sonra benzer kayıtları gruplandırır.
+
+## Örnek kullanım
+
+Önce kategorik alanların sayısal gösterimini inceleyin. Ölçekleme parametreleri eğitim verisinden öğrenilir ve aynı dönüşüm test kümesine uygulanır. Bir kaydın sıra dışı görünmesi tek başına saldırı kanıtı değildir.
+
+## Çalıştırma
+
+Çevrimdışı örnek için sanal ortamda `pip install -r requirements.txt` çalıştırın. Depodaki 01–04 numaralı dosyaları sırayla kullanın. Çalışmayı sağlanan eğitim ve test verileriyle sınırlı tutabilirsiniz.
+
+<details>
+<summary>Teknik ayrıntılar ve kurulum notları</summary>
 
 ## Workflow
 
@@ -49,3 +60,5 @@ The raw NSL-KDD training and test files are included for reproducibility. Genera
 This is an educational anomaly-detection project, not a production security control. Live-capture features may require administrator privileges and should only be used on networks and systems where you have authorization.
 
 > **Türkçe:** Bu proje eğitim amaçlıdır; canlı ağ izleme işlevleri yalnızca izinli ağlarda kullanılmalıdır.
+
+</details>
